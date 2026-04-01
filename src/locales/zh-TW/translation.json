@@ -1,0 +1,983 @@
+{
+  "settings": {
+    "title": "賬號設置",
+    "subtitle": "管理您的賬戶偏好和系統設置",
+    "language": {
+      "title": "語言和地區",
+      "description": "選擇您的首選界面語言",
+      "zh": "簡體中文",
+      "en": "English",
+      "zh-TW": "繁體中文"
+    },
+    "notification": {
+      "title": "通知設置",
+      "email": {
+        "title": "郵件通知",
+        "desc": "當有重要更新或活動時發送郵件"
+      },
+      "system": {
+        "title": "系統消息",
+        "desc": "在應用內接收消息推送"
+      },
+      "marketing": {
+        "title": "營銷推送",
+        "desc": "接收產品推薦和優惠信息"
+      }
+    },
+    "appearance": {
+      "title": "外觀設置",
+      "theme": {
+        "system": {
+          "title": "跟隨系統",
+          "desc": "自動適應系統主題"
+        },
+        "light": {
+          "title": "淺色模式",
+          "desc": "始終使用淺色外觀"
+        },
+        "dark": {
+          "title": "深色模式",
+          "desc": "始終使用深色外觀"
+        }
+      },
+      "color": {
+        "title": "主題顏色"
+      },
+      "watermark": {
+        "title": "顯示全局水印",
+        "desc": "在所有頁面顯示安全水印，用於防止敏感信息洩露"
+      }
+    },
+    "security": {
+      "title": "登錄與安全",
+      "password": "賬戶密碼",
+      "passwordSet": "已設置",
+      "change": "修改",
+      "phone": "綁定手機",
+      "changePhone": "更換",
+      "mfa": "MFA 認證",
+      "disabled": "未開啟",
+      "enable": "開啟",
+      "device": {
+        "current": "當前設備",
+        "online": "在線",
+        "logout": "退出",
+        "logoutAll": "退出所有設備"
+      }
+    }
+  },
+  "menu": {
+    "dashboard": "儀表盤",
+    "tenants": "租戶管理",
+    "users": "用戶管理",
+    "roles": "角色管理",
+    "platformRoles": "角色管理",
+    "tenantRoles": "租戶角色",
+    "organization": "組織管理",
+    "applications": "應用管理",
+    "myApps": "我的應用",
+    "examples": "示例頁面",
+    "examples.overview": "概覽",
+    "examples.splitPane": "分割面板",
+    "examples.stepForm": "分步表單",
+    "examples.schemaForm": "JSON 表單",
+    "examples.descriptions": "描述列表",
+    "examples.editableTable": "可編輯表格",
+    "examples.upload": "文件上傳",
+    "examples.editor": "富文本編輯器",
+    "examples.dataTable": "數據表格",
+    "examples.proTable": "高級表格",
+    "examples.charts": "圖表",
+    "examples.markdown": "Markdown 示例",
+    "examples.dialog": "對話框",
+    "examples.result": "結果頁",
+    "mobileComponents": "移動端組件",
+    "mobile": {
+      "basics": "基礎組件",
+      "primitives": "原子組件",
+      "navigation": "導航組件",
+      "display": "展示組件",
+      "feedback": "反饋組件",
+      "form": "表單組件",
+      "sprint3Sprint4": "Sprint3 & Sprint4 組件",
+      "advanced": "高級組件",
+      "charts": "圖表組件"
+    },
+    "settings": "設置",
+    "profile": "個人資料",
+    "signout": "退出登錄"
+  },
+  "examples": {
+        "proTable": {
+            "title": "高級表格",
+            "description": "具有行選擇、密度控制、列設置和高級篩選功能的強大表格組件。",
+            "headerTitle": "用戶管理",
+            "columns": {
+                "id": "ID",
+                "name": "姓名",
+                "email": "郵箱",
+                "role": "角色",
+                "department": "部門",
+                "phone": "電話",
+                "location": "地點",
+                "joinDate": "入職日期",
+                "bio": "簡介",
+                "status": "狀態",
+                "lastLogin": "最後登錄",
+                "actions": "操作"
+            },
+            "filter": {
+                "username": "用戶名",
+                "usernamePlaceholder": "搜索用戶名",
+                "email": "郵箱",
+                "emailPlaceholder": "搜索郵箱",
+                "role": "角色",
+                "rolePlaceholder": "選擇角色"
+            },
+            "toolbar": {
+                "newUser": "新建用戶",
+                "delete": "刪除 ({{count}})"
+            },
+            "status": {
+                "active": "啟用",
+                "inactive": "禁用"
+            }
+        },
+        "overview": {
+      "title": "組件概覽",
+      "description": "應用程序中使用的優質 UI 組件集合。",
+      "general": { "title": "通用", "desc": "基礎按鈕、排版和圖標。" },
+      "layout": { "title": "佈局", "desc": "用於組織頁面結構的組件。" },
+      "dataEntry": { "title": "數據錄入", "desc": "表單和輸入控件。" },
+      "dataDisplay": { "title": "數據展示", "desc": "展示結構化數據。" },
+      "feedback": { "title": "反饋", "desc": "為用戶操作提供反饋。" }
+    },
+    "splitPane": {
+      "title": "分割面板",
+      "description": "用於創建可調整大小的分割佈局的組件。",
+      "basic": { "title": "基本用法", "desc": "水平分割。" },
+      "nested": { "title": "嵌套用法", "desc": "結合水平和垂直分割。" },
+      "props": { "title": "SplitPane 屬性" }
+    },
+    "stepForm": {
+      "title": "分步表單",
+      "description": "將長表單拆分為多個步驟。",
+      "basic": { "title": "基本用法", "desc": "簡單的分步表單示例。" },
+      "props": { "title": "StepForm 屬性" },
+      "step1": {
+        "title": "驗證身份",
+        "description": "請驗證您的身份",
+        "email": "郵箱地址",
+        "placeholder": "請輸入您的郵箱"
+      },
+      "step2": {
+        "title": "個人信息",
+        "description": "填寫您的詳細信息",
+        "fullName": "全名",
+        "placeholder": "請輸入您的姓名"
+      },
+      "step3": {
+        "title": "完成",
+        "success": "驗證成功"
+      }
+    },
+    "schemaForm": {
+      "title": "Schema 表單",
+      "description": "使用 JSON schema 配置動態生成帶驗證的表單。",
+      "basic": { "title": "基本用法", "desc": "包含各種輸入類型的標準表單。" },
+      "grid": { "title": "網格佈局", "desc": "使用 column 屬性和 span 控制佈局。" },
+      "props": { "title": "SchemaForm 屬性" },
+      "field": {
+        "username": "用戶名",
+        "email": "郵箱",
+        "role": "角色",
+        "age": "年齡",
+        "agree": "我同意條款",
+        "firstname": "名",
+        "lastname": "姓",
+        "address": "地址",
+        "placeholder": {
+          "username": "輸入用戶名",
+          "email": "輸入郵箱"
+        },
+        "option": {
+          "admin": "管理員",
+          "user": "用戶",
+          "none": "無"
+        }
+      }
+    },
+    "descriptions": {
+      "title": "描述列表",
+      "description": "成組展示多個只讀字段。",
+      "basic": { "title": "基本用法", "desc": "帶邊框和標題的默認描述列表。" },
+      "props": { "title": "Descriptions 屬性" },
+      "itemProps": { "title": "DescriptionItem 屬性" },
+      "userInfo": "用戶信息",
+      "field": {
+        "username": "用戶名",
+        "telephone": "聯繫電話",
+        "live": "居住地",
+        "remark": "備註",
+        "address": "聯繫地址"
+      },
+      "data": {
+        "name": "周毛毛",
+        "city": "浙江省杭州市",
+        "empty": "無",
+        "fullAddress": "浙江省杭州市西湖區萬塘路18號"
+      }
+    },
+    "editableTable": {
+      "title": "可編輯表格",
+      "description": "支持行內編輯的表格組件。",
+      "basic": { "title": "基本用法", "desc": "點擊編輯圖標修改行數據。" },
+      "props": { "title": "EditableTable 屬性" },
+      "col": {
+        "id": "ID",
+        "name": "姓名",
+        "email": "郵箱",
+        "role": "角色"
+      },
+      "alert": {
+        "saved": "保存的數據已打印到控制台"
+      }
+    },
+    "result": {
+      "title": "結果頁",
+      "description": "用於反饋一系列操作任務的結果。",
+      "success": {
+        "title": "成功",
+        "desc": "展示成功信息。",
+        "resultTitle": "成功購買雲服務器 ECS！",
+        "resultSubTitle": "訂單號：2017182818828182881 雲服務器配置需要 1-5 分鐘，請稍候。",
+        "btn": {
+          "console": "返回控制台",
+          "buyAgain": "再次購買"
+        }
+      },
+      "error": {
+        "title": "失敗",
+        "desc": "展示錯誤信息。",
+        "resultTitle": "提交失敗",
+        "resultSubTitle": "請核對並修改以下信息後，再重新提交。"
+      },
+      "props": { "title": "Result 屬性" }
+    },
+    "dataTable": {
+      "title": "數據表格",
+      "description": "功能強大的數據表格，支持排序、篩选和分頁。",
+      "tableTitle": "用戶列表",
+      "col": {
+        "name": "姓名",
+        "email": "郵箱",
+        "role": "角色",
+        "status": "狀態",
+        "lastLogin": "最後登錄"
+      }
+    },
+    "charts": {
+      "title": "圖表",
+      "description": "基於 Recharts 的常用圖表組件。",
+      "bar": {
+        "title": "柱狀圖",
+        "desc": "展示分類數據。",
+        "chartTitle": "月度銷售額"
+      },
+      "pie": {
+        "title": "餅圖",
+        "desc": "展示佔比情況。",
+        "chartTitle": "分佈情況"
+      },
+      "trend": {
+        "title": "趨勢圖",
+        "desc": "展示數據隨時間的變化。",
+        "chartTitle": "用戶增長"
+      }
+    },
+    "markdown": {
+      "title": "Markdown 示例",
+      "description": "展示 Markdown 渲染能力，包括數學公式、Mermaid 圖表和代碼高亮。"
+    },
+    "upload": {
+      "title": "文件上傳",
+      "description": "支持拖拽的文件上傳組件。",
+      "basic": {
+        "title": "基本用法",
+        "desc": "支持拖拽和文件列表展示。"
+      }
+    },
+    "editor": {
+      "title": "富文本編輯器",
+      "description": "基於 Tiptap 的所見即所得編輯器。",
+      "basic": {
+        "title": "基本用法",
+        "desc": "支持常用的文本格式化功能。"
+      }
+    },
+    "dialog": {
+      "title": "對話框",
+      "description": "用於重要信息交互的模態框。",
+      "basic": {
+        "title": "基本用法",
+        "desc": "包含表單的對話框。"
+      },
+      "btn": {
+        "editProfile": "編輯資料",
+        "save": "保存更改"
+      },
+      "modal": {
+        "title": "編輯資料",
+        "desc": "在這裡修改您的個人資料。完成後點擊保存。"
+      },
+      "form": {
+        "name": "名稱",
+        "username": "用戶名"
+      }
+    },
+    "apiTable": {
+      "header": {
+        "prop": "屬性",
+        "type": "類型",
+        "default": "默認值",
+        "desc": "說明"
+      }
+    },
+    "componentPreview": {
+      "btn": {
+        "showCode": "顯示代碼",
+        "hideCode": "隱藏代碼"
+      }
+    }
+  },
+  "header": {
+    "fullscreen": {
+      "enter": "全屏",
+      "exit": "退出全屏"
+    },
+    "search": {
+      "placeholder": "站內搜索"
+    },
+    "notice": {
+      "tab": {
+        "notification": "通知",
+        "message": "消息",
+        "event": "待辦"
+      },
+      "empty": {
+        "notification": "你已查看所有通知",
+        "message": "您已讀完所有消息",
+        "event": "你已完成所有待辦"
+      },
+      "clear": "清空",
+      "viewMore": "查看更多"
+    }
+  },
+  "theme": {
+    "title": "主題配置",
+    "mode": {
+      "title": "主題模式",
+      "light": "淺色",
+      "dark": "深色",
+      "system": "跟隨系統"
+    },
+    "color": {
+      "title": "主題色"
+    }
+  },
+  "login": {
+    "title": "歡迎回來",
+    "subtitle": "請登錄您的賬戶以繼續",
+    "form": {
+      "username": {
+        "label": "用戶名",
+        "placeholder": "請輸入用戶名",
+        "required": "請輸入用戶名和密碼"
+      },
+      "password": {
+        "label": "密碼",
+        "placeholder": "請輸入密碼"
+      },
+      "remember": "記住我",
+      "forgotPassword": "忘記密碼？",
+      "submit": "登錄",
+      "noAccount": "還沒有賬號？",
+      "register": "立即註冊"
+    },
+    "message": {
+      "success": "登錄成功",
+      "failed": "登錄失敗：{{error}}"
+    }
+  },
+  "dashboard": {
+    "title": "儀表盤",
+    "subtitle": "歡迎回來，查看您的儀表盤概覽。",
+    "section": {
+      "overview": "概覽",
+      "recentSales": "最近交易"
+    },
+    "stats": {
+      "revenue": {
+        "title": "總收入",
+        "period": "較上月"
+      },
+      "subscriptions": {
+        "title": "訂閱數",
+        "period": "較上月"
+      },
+      "sales": {
+        "title": "銷售額",
+        "period": "較上月"
+      },
+      "activeNow": {
+        "title": "當前活躍",
+        "period": "較上小時"
+      }
+    },
+    "placeholder": "圖表佔位符",
+    "error": "加載儀表盤數據失敗"
+  },
+  "common": {
+    "toc": "目錄",
+    "status": {
+        "active": "啟用",
+        "inactive": "禁用",
+        "banned": "封禁",
+        "suspended": "已暫停"
+      },
+    "role": {
+      "admin": "管理員",
+      "manager": "經理",
+      "user": "用戶",
+      "system": "系統",
+      "custom": "自定義",
+      "systemRole": "系統角色"
+    },
+    "action": {
+      "cancel": "取消",
+      "confirm": "確認",
+      "submit": "提交",
+      "create": "創建",
+      "update": "更新",
+      "edit": "編輯",
+      "delete": "刪除",
+      "save": "保存",
+      "back": "返回",
+      "next": "下一步",
+      "finish": "完成",
+      "openMenu": "打開菜單",
+      "viewDetails": "查看詳情"
+    },
+    "searchPlaceholder": "輸入命令或搜尋...",
+    "placeholder": {
+        "search": "輸入關鍵詞搜尋..."
+    },
+    "loading": "加載中...",
+    "table": {
+        "loading": "加載中...",
+        "noData": "暫無數據",
+        "total": "共 {{count}} 條",
+        "previous": "上一頁",
+        "pageOf": "第 {{current}} 頁，共 {{total}} 頁",
+        "next": "下一頁",
+        "actions": "操作",
+        "columnSettings": "列設置",
+        "density": "表格密度",
+        "densityDefault": "默認",
+        "densityMiddle": "中等",
+        "densityCompact": "緊湊",
+        "reload": "刷新",
+        "selected": "已選擇 {{count}} 項"
+    },
+    "placeholder": {
+        "search": "輸入關鍵詞搜尋..."
+    },
+    "message": {
+        "operationFailed": "操作失敗"
+    }
+  },
+  "command": {
+    "dialogLabel": "全局命令選單",
+    "empty": "未找到結果。",
+    "suggestions": "建議",
+    "theme": "主題",
+    "light": "淺色模式",
+    "dark": "深色模式",
+    "settings": "設置",
+    "dashboard": "儀表盤",
+    "system": "跟隨系統",
+    "account": "賬戶",
+    "profile": "個人資料",
+    "logout": "退出登錄",
+    "footer": {
+      "navigate": "使用方向鍵導航",
+      "select": "選擇"
+    }
+  },
+  "tour": {
+    "sidebar": {
+      "title": "導航選單",
+      "description": "在這裡瀏覽應用的不同模組。"
+    },
+    "command": {
+      "title": "命令選單",
+      "description": "按 Cmd+K 或點擊此處訪問全局命令和導航。"
+    },
+    "theme": {
+      "title": "主題設置",
+      "description": "自定義外觀，包括顏色、圓角和縮放。"
+    },
+    "profile": {
+      "title": "用戶資料",
+      "description": "管理您的賬戶設置和偏好。"
+    }
+  },
+  "pagination": {
+    "prev": "上一頁",
+    "next": "下一頁",
+    "total": "第 {{current}} 頁，共 {{total}} 頁"
+  },
+  "user": {
+    "title": "用戶管理",
+    "description": "管理租戶用戶及其角色。",
+    "breadcrumb": {
+      "system": "系統管理",
+      "users": "用戶列表"
+    },
+    "button": {
+      "add": "新建用戶"
+    },
+    "filter": {
+      "username": "用戶名",
+      "email": "郵箱",
+      "role": "角色",
+      "status": "狀態"
+    },
+    "table": {
+      "name": "姓名",
+      "user": "用戶",
+      "role": "角色",
+      "department": "部門",
+      "status": "狀態",
+      "action": {
+        "title": "操作",
+        "edit": "編輯",
+        "delete": "刪除",
+        "openMenu": "打開菜單"
+      }
+    },
+    "form": {
+      "title": {
+        "create": "創建用戶",
+        "edit": "編輯用戶"
+      },
+      "avatar": {
+        "label": "頭像"
+      },
+      "name": {
+        "label": "姓名",
+        "placeholder": "請輸入姓名",
+        "error": {
+          "min": "姓名至少需要2個字符"
+        }
+      },
+      "department": {
+        "label": "部門",
+        "placeholder": "選擇部門",
+        "none": "無"
+      },
+      "description": {
+        "create": "添加新用戶到租戶。",
+        "edit": "更新用戶詳情。"
+      },
+      "username": {
+        "label": "用戶名",
+        "placeholder": "請輸入用戶名",
+        "error": {
+          "min": "用戶名至少需要3個字符"
+        }
+      },
+      "email": {
+        "label": "郵箱",
+        "placeholder": "請輸入郵箱",
+        "error": {
+          "invalid": "無效的郵箱地址"
+        }
+      },
+      "role": {
+        "label": "角色",
+        "placeholder": "選擇角色",
+        "error": {
+          "required": "角色不能為空"
+        }
+      },
+      "status": {
+        "label": "狀態",
+        "placeholder": "選擇狀態"
+      },
+      "password": {
+        "label": "密碼",
+        "placeholder": "請輸入密碼",
+        "error": {
+          "min": "密碼至少需要6個字符"
+        }
+      },
+      "message": {
+        "createSuccess": "用戶創建成功",
+        "updateSuccess": "用戶更新成功",
+        "operationFailed": "操作失敗"
+      }
+    },
+    "message": {
+      "deleteConfirm": "確定要刪除用戶 \"{{name}}\" 嗎？",
+      "deleteSuccess": "用戶已刪除",
+      "deleteFailed": "刪除用戶失敗",
+      "fetchFailed": "獲取用戶列表失敗",
+      "createSuccess": "用戶創建成功",
+      "updateSuccess": "用戶更新成功"
+    }
+  },
+  "role": {
+    "title": "角色管理",
+    "description": "管理角色和權限。",
+    "breadcrumb": {
+      "roles": "角色列表"
+    },
+    "button": {
+      "create": "新建角色"
+    },
+    "table": {
+      "name": "角色名稱",
+      "code": "角色編碼",
+      "description": "描述",
+      "status": "狀態",
+      "createdAt": "創建時間",
+      "type": "類型",
+      "action": "操作"
+    },
+    "type": {
+      "system": "系統",
+      "custom": "自定義"
+    },
+    "label": {
+      "systemRole": "系統角色"
+    },
+    "type": {
+      "system": "系統",
+      "custom": "自定義"
+    },
+    "label": {
+      "systemRole": "系統角色"
+    },
+    "form": {
+      "title": {
+        "create": "創建角色",
+        "edit": "編輯角色"
+      },
+      "name": {
+        "label": "角色名稱",
+        "placeholder": "請輸入角色名稱",
+        "error": {
+          "min": "角色名稱至少需要2個字符"
+        }
+      },
+      "code": {
+        "label": "角色編碼",
+        "placeholder": "請輸入角色編碼",
+        "error": {
+          "min": "角色編碼至少需要2個字符"
+        }
+      },
+      "description": {
+        "label": "描述",
+        "placeholder": "請輸入描述"
+      },
+      "permissions": {
+        "label": "權限"
+      },
+      "message": {
+        "createSuccess": "角色創建成功",
+        "updateSuccess": "角色更新成功",
+        "createFailed": "創建角色失敗",
+        "updateFailed": "更新角色失敗",
+        "fetchFailed": "獲取權限列表失敗",
+        "saveFailed": "保存角色失敗"
+      }
+    },
+    "permission": {
+      "module": "模組",
+      "permissions": "權限",
+      "group": {
+        "user": "用戶管理",
+        "tenant": "租戶管理",
+        "system": "系統設置"
+      },
+      "moduleName": {
+        "dashboard": "儀表盤",
+        "user": "用戶管理",
+        "role": "角色管理",
+        "settings": "設置"
+      }
+    },
+    "message": {
+      "deleteConfirm": "確定要刪除角色 \"{{name}}\" 嗎？",
+      "deleteSuccess": "角色刪除成功",
+      "deleteFailed": "刪除角色失敗",
+      "fetchFailed": "獲取角色列表失敗"
+    }
+  },
+  "error": {
+    "403": {
+      "title": "403 禁止訪問",
+      "description": "抱歉，您沒有權限訪問此頁面。",
+      "back": "返回儀表盤"
+    },
+    "404": {
+      "title": "404 頁面未找到",
+      "description": "抱歉，您訪問的頁面不存在。",
+      "back": "返回儀表盤"
+    },
+    "500": {
+      "title": "500 服務器錯誤",
+      "description": "抱歉，服務器出錯了。請稍後再試。",
+      "reload": "刷新頁面",
+      "back": "返回儀表盤"
+    }
+  },
+  "profile": {
+    "title": "個人資料",
+    "header": {
+      "changeAvatar": "更換頭像",
+      "editProfile": "編輯資料",
+      "department": "產品研發部",
+      "location": "上海市 · 徐匯區"
+    },
+    "basicInfo": {
+      "title": "基本信息",
+      "name": "真實姓名",
+      "nickname": "暱稱",
+      "phone": "聯繫電話",
+      "email": "電子郵箱",
+      "joinDate": "入職日期",
+      "save": "保存更改"
+    },
+    "bio": {
+      "title": "個人簡介",
+      "placeholder": "熱愛技術，專注於用戶體驗設計和前端開發。擁有多年的全棧開發經驗，善於解決複雜的技術問題。"
+    },
+    "security": {
+      "title": "賬號安全",
+      "password": "賬戶密碼",
+      "passwordSet": "已設置",
+      "change": "修改",
+      "phone": "綁定手機",
+      "changePhone": "更換",
+      "mfa": "MFA 認證",
+      "disabled": "未開啟",
+      "enable": "開啟"
+    },
+    "team": {
+      "title": "團隊成員",
+      "role": "開發者"
+    }
+  },
+  "tenant": {
+    "title": "租戶管理",
+    "description": "管理系統中的所有租戶。",
+    "switcher": {
+      "success": "切換租戶成功",
+      "error": "切換租戶失敗",
+      "selectTenant": "選擇租戶",
+      "defaultCode": "租戶",
+      "availableTenants": "可用租戶",
+      "create": "創建租戶",
+      "createToast": "創建租戶"
+    },
+    "table": {
+      "name": "租戶名稱",
+      "code": "租戶編碼",
+      "domain": "域名",
+      "status": "狀態",
+      "createdAt": "創建時間",
+      "subscription": "訂閱",
+      "action": "操作"
+    },
+    "action": {
+        "viewDetails": "查看詳情"
+    },
+    "form": {
+      "title": {
+        "create": "創建租戶",
+        "edit": "編輯租戶"
+      },
+      "name": { "label": "名稱", "placeholder": "請輸入租戶名稱" },
+      "code": { "label": "編碼", "placeholder": "請輸入租戶編碼" },
+      "domain": { "label": "域名", "placeholder": "請輸入域名" },
+      "logo": { "label": "Logo" }
+    },
+    "message": {
+        "createSuccess": "租戶創建成功",
+        "updateSuccess": "租戶更新成功",
+        "deleteConfirm": "確定要刪除租戶 \"{{name}}\" 嗎？",
+        "deleteSuccess": "租戶刪除成功",
+        "selectTenant": "請選擇一個租戶以查看內容。"
+    }
+  },
+  "organization": {
+    "title": "組織管理",
+    "description": "管理部門和成員結構。",
+    "scope": {
+      "label": "組織範圍",
+      "platform": "SaaS 平台",
+      "selectTenant": "選擇租戶"
+    },
+    "department": {
+      "title": "部門列表",
+      "add": "添加部門",
+      "edit": "編輯部門",
+      "delete": "刪除部門",
+      "name": { "label": "部門名稱", "placeholder": "請輸入部門名稱" },
+      "code": { "label": "部門編碼", "placeholder": "請輸入部門編碼" },
+      "manager": { "label": "負責人", "placeholder": "選擇負責人" },
+      "description": { "label": "描述", "placeholder": "請輸入描述" },
+      "searchPlaceholder": "搜尋部門...",
+      "empty": "暫無部門",
+      "searchEmpty": "未找到匹配的部門",
+      "listFor": "{{name}} 組織列表",
+      "table": {
+        "createdAt": "創建時間",
+        "status": "狀態"
+      },
+        "stats": {
+          "total": "部門總數",
+          "root": "一級部門",
+          "children": "直屬子部門"
+        },
+        "detail": {
+          "id": "部門 ID",
+          "parentId": "上級部門",
+          "order": "排序",
+          "root": "根部門"
+        },
+        "form": {
+          "title": {
+            "create": "創建部門",
+            "edit": "編輯部門"
+          },
+          "description": {
+            "create": "為組織新增一個部門。",
+            "edit": "更新部門詳細信息。"
+          },
+          "parent": {
+            "label": "上級部門",
+            "placeholder": "選擇上級部門",
+            "root": "根部門（無）"
+          },
+          "order": {
+            "label": "排序"
+          },
+          "name": {
+            "error": {
+              "min": "部門名稱至少需要2個字符"
+            }
+          },
+          "code": {
+            "error": {
+              "min": "部門編碼至少需要2個字符"
+            }
+          }
+        },
+      "select": "選擇部門",
+      "createPrompt": "在左側選擇一個部門查看詳情，或創建一個新部門",
+      "message": {
+          "createSuccess": "部門創建成功",
+          "updateSuccess": "部門更新成功",
+          "deleteConfirm": "確定要刪除部門 \"{{name}}\" 嗎？",
+          "deleteSuccess": "部門刪除成功",
+          "fetchFailed": "獲取部門列表失敗",
+          "deleteFailed": "刪除部門失敗"
+      }
+    },
+    "member": {
+      "title": "部門成員",
+      "add": "添加成員",
+      "remove": "移除成員",
+      "manage": "管理成員",
+      "message": {
+          "addSuccess": "成員添加成功",
+          "removeSuccess": "成員移除成功",
+          "removeConfirm": "確定要移除成員 \"{{name}}\" 嗎？",
+          "listFor": "查看 {{name}} 的成員列表"
+      }
+    }
+  },
+  "application": {
+    "title": "應用管理",
+    "description": "管理系統中的應用。",
+    "tenant": {
+      "title": "應用訂閱",
+      "description": "訂閱和管理租戶應用。",
+      "browseMarketplace": "瀏覽應用市場",
+      "status": {
+        "active": "已訂閱",
+        "inactive": "未訂閱",
+        "suspended": "已暫停"
+      },
+      "started": "訂閱於 {{date}}",
+      "action": {
+        "unsubscribe": "取消訂閱"
+      },
+      "empty": "暫無訂閱應用，去市場看看吧",
+      "message": {
+        "subscribeSuccess": "訂閱成功",
+        "subscribeFailed": "訂閱失敗",
+        "unsubscribeSuccess": "取消訂閱成功",
+        "unsubscribeFailed": "取消訂閱失敗",
+        "unsubscribeConfirm": "確定要取消訂閱該應用嗎？",
+        "fetchFailed": "獲取訂閱列表失敗"
+      }
+    },
+    "marketplace": {
+      "title": "應用市場",
+      "description": "瀏覽並訂閱可用的應用。"
+    },
+    "table": {
+        "name": "應用名稱",
+        "code": "應用編碼",
+        "category": "分類",
+        "price": "價格",
+        "status": "狀態",
+        "action": "操作"
+    },
+    "button": {
+        "register": "註冊應用",
+        "subscribe": "訂閱",
+        "subscribed": "已訂閱"
+    },
+    "message": {
+        "deleteConfirm": "確定要刪除應用 \"{{name}}\" 嗎？",
+        "deleteSuccess": "應用刪除成功",
+        "deleteFailed": "刪除應用失敗"
+    },
+    "platform": {
+      "title": "應用註冊",
+      "description": "管理平台上可用的應用程序。",
+      "table": {
+        "name": "應用名稱",
+        "code": "應用編碼",
+        "version": "版本",
+        "status": "狀態",
+        "provider": "提供商",
+        "action": "操作"
+      },
+      "form": {
+        "title": {
+            "create": "註冊應用",
+            "edit": "編輯應用"
+        },
+        "name": { "label": "應用名稱", "placeholder": "請輸入應用名稱" },
+        "code": { "label": "應用編碼", "placeholder": "請輸入應用編碼" }
+      }
+    }
+  }
+}

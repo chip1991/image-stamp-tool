@@ -1,0 +1,154 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "Fira Code", "JetBrains Mono", monospace;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: rgb(var(--primary));
+  --color-primary-foreground: rgb(var(--primary-foreground));
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Dynamic Radius Map */
+  --radius-xs: calc(var(--radius) - 4px);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+}
+
+/* Global Scrollbar Styling */
+@layer base {
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-muted-foreground); /* Using theme color directly if possible, or fallback */
+    background-color: color-mix(in srgb, var(--color-muted-foreground) 30%, transparent);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: color-mix(in srgb, var(--color-muted-foreground) 50%, transparent);
+  }
+}
+
+:root {
+  /* 安全区域适配 */
+  --safe-area-inset-top: env(safe-area-inset-top, 0px);
+  --safe-area-inset-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-inset-left: env(safe-area-inset-left, 0px);
+  --safe-area-inset-right: env(safe-area-inset-right, 0px);
+
+  --background: #ffffff;
+  --foreground: #020817;
+
+  --card: #ffffff;
+  --card-foreground: #020817;
+
+  --popover: #ffffff;
+  --popover-foreground: #020817;
+
+  /* Primary is dynamic via ThemeContext */
+  --primary: 37 99 235;
+  --primary-foreground: 255 255 255;
+
+  --secondary: #f1f5f9;
+  --secondary-foreground: #0f172a;
+
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+
+  --accent: #f1f5f9;
+  --accent-foreground: #0f172a;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #f8fafc;
+
+  /* Lighter border for clean look */
+  --border: #f1f5f9;
+  --input: #e2e8f0;
+  --ring: #94a3b8;
+
+  --radius: 0.5rem;
+}
+
+.dark {
+  /* L0: Pure Black Background for OLED Infinity Depth */
+  --background: #000000;
+  /* Adaptive Typography: 87% opacity for reduced halation */
+  --foreground: rgba(255, 255, 255, 0.87);
+
+  /* L1: Card Surface (Elevated via Lightness, not Shadow) */
+  /* #1C1C1E with slight blue-purple tint to counteract OLED warm noise */
+  --card: #1C1C1E;
+  --card-foreground: rgba(255, 255, 255, 0.87);
+
+  /* L2: Modals/Popovers (Higher lightness) */
+  --popover: #2C2C2E;
+  --popover-foreground: rgba(255, 255, 255, 0.87);
+
+  /* Primary is dynamic via ThemeContext, but defaults here */
+  --primary-foreground: #ffffff;
+
+  /* Secondary Elements */
+  --secondary: #2C2C2E;
+  --secondary-foreground: rgba(255, 255, 255, 0.87);
+
+  /* Muted/Tertiary Elements */
+  --muted: #2C2C2E;
+  /* Secondary Text: 60% opacity */
+  --muted-foreground: rgba(255, 255, 255, 0.60);
+
+  --accent: #2C2C2E;
+  --accent-foreground: rgba(255, 255, 255, 0.87);
+
+  --destructive: #7f1d1d;
+  --destructive-foreground: #f8fafc;
+
+  /* Borderlessness: Use 8% opacity white for subtle separation */
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.08);
+  --ring: rgba(255, 255, 255, 0.08);
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+}

@@ -1,0 +1,120 @@
+
+
+
+--------------------------------------------------
+
+nvidia-GLM5大模型使用方法.md
+
+
+
+Select your target environment
+
+Linux with Docker
+Deploying your application in production? Get started with a 90-day evaluation of NVIDIA AI Enterprise
+Get NVIDIA AI Enterprise
+Follow the steps below to download and run the NVIDIA NIM inference microservice for this model on your infrastructure of choice.
+
+Step 1
+Generate API Key
+Get API Key
+Step 2
+Pull and Run the NIM
+Bash
+
+Copy
+$ docker login nvcr.io
+Username: $oauthtoken
+Password: <PASTE_API_KEY_HERE>
+Pull and run the NVIDIA NIM with the command below. This will download the optimized model for your infrastructure.
+
+Bash
+
+Copy
+export NGC_API_KEY=<PASTE_API_KEY_HERE>
+export LOCAL_NIM_CACHE=~/.cache/nim
+mkdir -p "$LOCAL_NIM_CACHE"
+chmod -R a+w "$LOCAL_NIM_CACHE"
+docker run -it --rm \
+    --gpus all \
+    --shm-size=16GB \
+    -e NGC_API_KEY \
+    -v "$LOCAL_NIM_CACHE:/opt/nim/.cache" \
+    -p 8000:8000 \
+    nvcr.io/nim/zai-org/glm-5:latest
+Step 3
+Test the NIM
+You can now make a local API call using this curl command:
+
+Bash
+
+Copy
+curl -X 'POST' \
+'http://0.0.0.0:8000/v1/chat/completions' \
+-H 'accept: application/json' \
+-H 'Content-Type: application/json' \
+-d '{
+    "model": "zai-org/GLM-5",
+    "messages": [{"role":"user", "content":"Which number is larger, 9.11 or 9.8?"}],
+    "max_tokens": 64
+}'
+For more details on getting started with this NIM, visit the NVIDIA NIM Docs.
+
+Terms of Use
+Privacy Policy
+Your Privacy Choices
+Contact
+Copyright © 2026 NVIDIA Corporation
+
+
+----------------------------------------
+
+nvidia-GLM5大模型参数 key1.md
+
+
+API Key Granted
+This is the only time your key will be displayed. This key is for API testing use only and is valid for 6 months.
+
+ID
+bf7c800f-2817-46de-9008-111b5955c5e4
+Name
+NVIDIABuild-Autogen-25
+Expiration
+08/25/2026
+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
+
+
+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
+
+Keep your key a secret. Do not share it or store it in a place where others can see or copy it.
+
+Close
+Copy Key
+
+
+
+----------------------------------------
+
+nvidia-GLM5大模型参数 key2.md
+
+
+API Key Granted
+This is the only time your key will be displayed. This key is for API testing use only and is valid for 100 years.
+
+ID
+0fa1ef0b-4d18-4011-bc3e-e12189f2bbbd
+Name
+NVIDIA666
+Expiration
+02/25/2126
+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
+
+Keep your key a secret. Do not share it or store it in a place where others can see or copy it.
+
+Cancel
+Copy API Key
+
+----------------------------------------
+
+- 邮箱 : admin@example.com
+- 密码 : password123
+

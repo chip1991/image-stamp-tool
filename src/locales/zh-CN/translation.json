@@ -1,0 +1,1092 @@
+{
+  "settings": {
+    "title": "账号设置",
+    "subtitle": "管理您的账户偏好和系统设置",
+    "language": {
+      "title": "语言和地区",
+      "description": "选择您的首选界面语言",
+      "zh": "简体中文",
+      "en": "English",
+      "zh-TW": "繁体中文"
+    },
+    "notification": {
+      "title": "通知设置",
+      "email": {
+        "title": "邮件通知",
+        "desc": "当有重要更新或活动时发送邮件"
+      },
+      "system": {
+        "title": "系统消息",
+        "desc": "在应用内接收消息推送"
+      },
+      "marketing": {
+        "title": "营销推送",
+        "desc": "接收产品推荐和优惠信息"
+      }
+    },
+    "appearance": {
+      "title": "外观设置",
+      "theme": {
+        "system": {
+          "title": "跟随系统",
+          "desc": "自动适应系统主题"
+        },
+        "light": {
+          "title": "浅色模式",
+          "desc": "始终使用浅色外观"
+        },
+        "dark": {
+          "title": "深色模式",
+          "desc": "始终使用深色外观"
+        }
+      },
+      "color": {
+        "title": "主题颜色"
+      },
+      "watermark": {
+        "title": "显示全局水印",
+        "desc": "在所有页面显示安全水印，用于防止敏感信息泄露"
+      }
+    },
+    "security": {
+      "title": "登录与安全",
+      "password": "账户密码",
+      "passwordSet": "已设置",
+      "change": "修改",
+      "phone": "绑定手机",
+      "changePhone": "更换",
+      "mfa": "MFA 认证",
+      "disabled": "未开启",
+      "enable": "开启",
+      "device": {
+        "current": "当前设备",
+        "online": "在线",
+        "logout": "退出",
+        "logoutAll": "退出所有设备"
+      }
+    }
+  },
+  "menu": {
+    "platform": "平台管理",
+    "systemSettings": "系统设置",
+    "securitySettings": "安全设置",
+    "modelConfig": "大模型配置",
+    "modelCallLogs": "大模型调用记录",
+    "agentConfig": "智能体配置",
+    "dashboard": "仪表盘",
+    "tenants": "租户管理",
+    "users": "用户管理",
+    "roles": "角色管理",
+    "platformRoles": "角色管理",
+    "tenantRoles": "租户角色",
+    "organization": "组织管理",
+    "applications": "应用管理",
+    "myApps": "我的应用",
+    "examples": "示例页面",
+    "examples.overview": "概览",
+    "examples.splitPane": "分割面板",
+    "examples.stepForm": "分步表单",
+    "examples.schemaForm": "JSON 表单",
+    "examples.upload": "文件上传",
+    "examples.editor": "富文本编辑器",
+    "examples.descriptions": "描述列表",
+    "examples.editableTable": "可编辑表格",
+    "examples.dataTable": "数据表格",
+    "examples.proTable": "高级表格",
+    "examples.charts": "图表",
+    "examples.markdown": "Markdown 示例",
+    "examples.dialog": "弹窗",
+    "examples.result": "结果页",
+    "mobileComponents": "移动端组件",
+    "mobile": {
+      "basics": "基础组件",
+      "primitives": "原子组件",
+      "navigation": "导航组件",
+      "display": "展示组件",
+      "feedback": "反馈组件",
+      "form": "表单组件",
+      "sprint3Sprint4": "Sprint3 & Sprint4 组件",
+      "advanced": "高级组件",
+      "charts": "图表组件"
+    },
+    "settings": "设置",
+    "profile": "个人资料",
+    "resumes": "简历管理",
+    "candidates": "候选人管理",
+    "interviews": "面试安排",
+    "recruitmentAnalytics": "招聘分析",
+    "tags": "标签管理",
+    "signout": "退出登录"
+  },
+  "examples": {
+        "proTable": {
+            "title": "高级表格",
+            "description": "具有行选择、密度控制、列设置和高级筛选功能的强大表格组件。",
+            "headerTitle": "用户管理",
+            "columns": {
+                "id": "ID",
+                "name": "姓名",
+                "email": "邮箱",
+                "role": "角色",
+                "department": "部门",
+                "phone": "电话",
+                "location": "地点",
+                "joinDate": "入职日期",
+                "bio": "简介",
+                "status": "状态",
+                "lastLogin": "最后登录",
+                "actions": "操作"
+            },
+            "filter": {
+                "username": "用户名",
+                "usernamePlaceholder": "搜索用户名",
+                "email": "邮箱",
+                "emailPlaceholder": "搜索邮箱",
+                "role": "角色",
+                "rolePlaceholder": "选择角色"
+            },
+            "toolbar": {
+                "newUser": "新建用户",
+                "delete": "删除 ({{count}})"
+            },
+            "status": {
+                "active": "启用",
+                "inactive": "禁用"
+            }
+        },
+        "overview": {
+      "title": "组件概览",
+      "description": "应用程序中使用的优质 UI 组件集合。",
+      "general": { "title": "通用", "desc": "基础按钮、排版和图标。" },
+      "layout": { "title": "布局", "desc": "用于组织页面结构的组件。" },
+      "dataEntry": { "title": "数据录入", "desc": "表单和输入控件。" },
+      "dataDisplay": { "title": "数据展示", "desc": "展示结构化数据。" },
+      "feedback": { "title": "反馈", "desc": "为用户操作提供反馈。" }
+    },
+    "splitPane": {
+      "title": "分割面板",
+      "description": "用于创建可调整大小的分割布局的组件。",
+      "basic": { "title": "基本用法", "desc": "水平分割。" },
+      "nested": { "title": "嵌套用法", "desc": "结合水平和垂直分割。" },
+      "props": { "title": "SplitPane 属性" }
+    },
+    "stepForm": {
+      "title": "分步表单",
+      "description": "将长表单拆分为多个步骤。",
+      "basic": { "title": "基本用法", "desc": "简单的分步表单示例。" },
+      "props": { "title": "StepForm 属性" },
+      "step1": {
+        "title": "验证身份",
+        "description": "请验证您的身份",
+        "email": "邮箱地址",
+        "placeholder": "请输入您的邮箱"
+      },
+      "step2": {
+        "title": "个人信息",
+        "description": "填写您的详细信息",
+        "fullName": "全名",
+        "placeholder": "请输入您的姓名"
+      },
+      "step3": {
+        "title": "完成",
+        "success": "验证成功"
+      }
+    },
+    "schemaForm": {
+      "title": "Schema 表单",
+      "description": "使用 JSON schema 配置动态生成带验证的表单。",
+      "basic": { "title": "基本用法", "desc": "包含各种输入类型的标准表单。" },
+      "grid": { "title": "网格布局", "desc": "使用 column 属性和 span 控制布局。" },
+      "props": { "title": "SchemaForm 属性" },
+      "field": {
+        "username": "用户名",
+        "email": "邮箱",
+        "role": "角色",
+        "age": "年龄",
+        "agree": "我同意条款",
+        "firstname": "名",
+        "lastname": "姓",
+        "address": "地址",
+        "placeholder": {
+          "username": "输入用户名",
+          "email": "输入邮箱"
+        },
+        "option": {
+          "admin": "管理员",
+          "user": "用户"
+        }
+      }
+    },
+    "descriptions": {
+      "title": "描述列表",
+      "description": "成组展示多个只读字段。",
+      "basic": { "title": "基本用法", "desc": "带边框和标题的默认描述列表。" },
+      "props": { "title": "Descriptions 属性" },
+      "itemProps": { "title": "DescriptionItem 属性" },
+      "userInfo": "用户信息",
+      "field": {
+        "username": "用户名",
+        "telephone": "联系电话",
+        "live": "居住地",
+        "remark": "备注",
+        "address": "联系地址"
+      },
+      "data": {
+        "name": "周毛毛",
+        "city": "浙江省杭州市",
+        "empty": "无",
+        "fullAddress": "浙江省杭州市西湖区万塘路18号"
+      }
+    },
+    "editableTable": {
+      "title": "可编辑表格",
+      "description": "支持行内编辑的表格组件。",
+      "basic": { "title": "基本用法", "desc": "点击编辑图标修改行数据。" },
+      "props": { "title": "EditableTable 属性" },
+      "col": {
+        "id": "ID",
+        "name": "姓名",
+        "email": "邮箱",
+        "role": "角色"
+      },
+      "alert": {
+        "saved": "保存的数据已打印到控制台"
+      }
+    },
+    "dataTable": {
+      "title": "数据表格",
+      "description": "功能强大的数据表格，支持排序、筛选、分页。",
+      "tableTitle": "用户列表",
+      "col": {
+        "name": "姓名",
+        "email": "邮箱",
+        "role": "角色",
+        "status": "状态",
+        "lastLogin": "最后登录"
+      }
+    },
+    "charts": {
+      "title": "图表",
+      "description": "基于 Recharts 封装的常用图表组件。",
+      "bar": {
+        "title": "柱状图",
+        "desc": "展示分类数据。",
+        "chartTitle": "月度销售额"
+      },
+      "pie": {
+        "title": "饼图",
+        "desc": "展示占比情况。",
+        "chartTitle": "分布情况"
+      },
+      "trend": {
+        "title": "趋势图",
+        "desc": "展示数据随时间的变化。",
+        "chartTitle": "用户增长"
+      }
+    },
+    "markdown": {
+      "title": "Markdown 示例",
+      "description": "展示 Markdown 渲染能力，包括数学公式、Mermaid 图表和代码高亮。"
+    },
+    "upload": {
+      "title": "文件上传",
+      "description": "支持拖拽的文件上传组件。",
+      "basic": {
+        "title": "基本用法",
+        "desc": "支持拖拽和文件列表显示。"
+      }
+    },
+    "editor": {
+      "title": "富文本编辑器",
+      "description": "基于 Tiptap 的所见即所得编辑器。",
+      "basic": {
+        "title": "基本用法",
+        "desc": "支持常用的文本格式化功能。"
+      }
+    },
+    "dialog": {
+      "title": "弹窗",
+      "description": "模态对话框，用于重要信息的交互。",
+      "basic": {
+        "title": "基本用法",
+        "desc": "包含表单的弹窗。"
+      },
+      "btn": {
+        "editProfile": "编辑资料",
+        "save": "保存更改"
+      },
+      "modal": {
+        "title": "编辑资料",
+        "desc": "在这里修改您的个人资料。完成后点击保存。"
+      },
+      "form": {
+        "name": "姓名",
+        "username": "用户名"
+      }
+    },
+    "result": {
+      "title": "结果页",
+      "description": "用于反馈一系列操作任务的结果。",
+      "success": {
+        "title": "成功",
+        "desc": "展示成功信息。",
+        "resultTitle": "成功购买云服务器 ECS！",
+        "resultSubTitle": "订单号：2017182818828182881 云服务器配置需要 1-5 分钟，请稍候。",
+        "btn": {
+          "console": "返回控制台",
+          "buyAgain": "再次购买"
+        }
+      },
+      "error": {
+        "title": "失败",
+        "desc": "展示错误信息。",
+        "resultTitle": "提交失败",
+        "resultSubTitle": "请核对并修改以下信息后，再重新提交。"
+      },
+      "props": { "title": "Result 属性" }
+    },
+    "apiTable": {
+      "header": {
+        "prop": "属性",
+        "type": "类型",
+        "default": "默认值",
+        "desc": "说明"
+      }
+    },
+    "componentPreview": {
+      "btn": {
+        "showCode": "显示代码",
+        "hideCode": "隐藏代码"
+      }
+    }
+  },
+  "command": {
+    "dialogLabel": "全局命令菜单",
+    "empty": "未找到结果。",
+    "suggestions": "建议",
+    "theme": "主题",
+    "light": "浅色模式",
+    "dark": "深色模式",
+    "settings": "设置",
+    "dashboard": "仪表盘",
+    "system": "跟随系统",
+    "account": "账户",
+    "profile": "个人资料",
+    "logout": "退出登录",
+    "footer": {
+      "navigate": "使用方向键导航",
+      "select": "选择"
+    }
+  },
+  "tour": {
+    "sidebar": {
+      "title": "导航菜单",
+      "description": "在这里浏览应用的不同模块。"
+    },
+    "command": {
+      "title": "命令菜单",
+      "description": "按 Cmd+K 或点击此处访问全局命令和导航。"
+    },
+    "theme": {
+      "title": "主题设置",
+      "description": "自定义外观，包括颜色、圆角和缩放。"
+    },
+    "profile": {
+      "title": "用户资料",
+      "description": "管理您的账户设置和偏好。"
+    }
+  },
+  "pagination": {
+    "prev": "上一页",
+    "next": "下一页",
+    "total": "第 {{current}} 页，共 {{total}} 页"
+  },
+  "header": {
+    "fullscreen": {
+      "enter": "全屏",
+      "exit": "退出全屏"
+    },
+    "search": {
+      "placeholder": "站内搜索"
+    },
+    "notice": {
+      "tab": {
+        "notification": "通知",
+        "message": "消息",
+        "event": "待办"
+      },
+      "empty": {
+        "notification": "你已查看所有通知",
+        "message": "您已读完所有消息",
+        "event": "你已完成所有待办"
+      },
+      "clear": "清空",
+      "viewMore": "查看更多"
+    }
+  },
+  "theme": {
+    "title": "主题配置",
+    "mode": {
+      "title": "主题模式",
+      "light": "浅色",
+      "dark": "深色",
+      "system": "跟随系统"
+    },
+    "color": {
+      "title": "主题色"
+    }
+  },
+  "login": {
+    "title": "欢迎回来",
+    "subtitle": "请登录您的账户以继续",
+    "form": {
+      "username": {
+        "label": "用户名",
+        "placeholder": "请输入用户名",
+        "required": "请输入用户名和密码"
+      },
+      "password": {
+        "label": "密码",
+        "placeholder": "请输入密码"
+      },
+      "remember": "记住我",
+      "forgotPassword": "忘记密码？",
+      "submit": "登录",
+      "noAccount": "还没有账号？",
+      "register": "立即注册"
+    },
+    "message": {
+      "success": "登录成功",
+      "failed": "登录失败：{{error}}"
+    }
+  },
+  "dashboard": {
+    "title": "仪表盘",
+    "subtitle": "欢迎回来，查看您的仪表盘概览。",
+    "section": {
+      "overview": "概览",
+      "recentSales": "最近交易"
+    },
+    "stats": {
+      "revenue": {
+        "title": "总收入",
+        "period": "较上月"
+      },
+      "subscriptions": {
+        "title": "订阅数",
+        "period": "较上月"
+      },
+      "sales": {
+        "title": "销售额",
+        "period": "较上月"
+      },
+      "activeNow": {
+        "title": "当前活跃",
+        "period": "较上小时"
+      }
+    },
+    "placeholder": "图表占位符",
+    "error": "加载仪表盘数据失败"
+  },
+  "user": {
+    "title": "用户管理",
+    "description": "管理租户用户及其角色。",
+    "platform": {
+      "description": "平台层级的用户管理，包含平台运营人员与所有租户用户。"
+    },
+    "breadcrumb": {
+      "system": "系统管理",
+      "users": "用户列表"
+    },
+    "button": {
+      "add": "新建用户"
+    },
+    "filter": {
+      "scope": "用户范围筛选:",
+      "platformUsers": "平台用户 (Platform Users)",
+      "allTenantUsers": "所有租户用户 (All Tenant Users)",
+      "username": "用户名",
+      "email": "邮箱",
+      "role": "角色",
+      "status": "状态"
+    },
+    "table": {
+      "name": "姓名",
+      "user": "用户",
+      "role": "角色",
+      "department": "部门",
+      "typeTenant": "类型 / 租户",
+      "createdAt": "创建时间",
+      "status": "状态",
+      "action": {
+        "title": "操作",
+        "edit": "编辑",
+        "delete": "删除",
+        "openMenu": "打开菜单"
+      }
+    },
+    "form": {
+      "title": {
+        "create": "创建用户",
+        "edit": "编辑用户"
+      },
+      "avatar": {
+        "label": "头像"
+      },
+      "name": {
+        "label": "姓名",
+        "placeholder": "请输入姓名",
+        "error": {
+          "min": "姓名至少需要2个字符"
+        }
+      },
+      "department": {
+        "label": "部门",
+        "placeholder": "选择部门",
+        "none": "无"
+      },
+      "description": {
+        "create": "添加新用户到租户。",
+        "edit": "更新用户详情。"
+      },
+      "username": {
+        "label": "用户名",
+        "placeholder": "请输入用户名",
+        "error": {
+          "min": "用户名至少需要3个字符"
+        }
+      },
+      "email": {
+        "label": "邮箱",
+        "placeholder": "请输入邮箱",
+        "error": {
+          "invalid": "无效的邮箱地址"
+        }
+      },
+      "role": {
+        "label": "角色",
+        "placeholder": "选择角色",
+        "error": {
+          "required": "角色不能为空"
+        }
+      },
+      "status": {
+        "label": "状态",
+        "placeholder": "选择状态"
+      },
+      "password": {
+        "label": "密码",
+        "placeholder": "请输入密码",
+        "error": {
+          "min": "密码至少需要6个字符"
+        }
+      },
+      "message": {
+        "createSuccess": "用户创建成功",
+        "updateSuccess": "用户更新成功",
+        "operationFailed": "操作失败"
+      }
+    },
+    "message": {
+      "deleteConfirm": "确定要删除用户 \"{{name}}\" 吗？",
+      "deleteSuccess": "用户已删除",
+      "deleteFailed": "删除用户失败",
+      "fetchFailed": "获取用户列表失败",
+      "createSuccess": "用户创建成功",
+      "updateSuccess": "用户更新成功"
+    },
+    "type": {
+      "platform": "平台用户"
+    },
+    "list": {
+      "platform": "平台用户列表",
+      "allTenants": "所有租户用户列表"
+    }
+  },
+  "role": {
+    "title": "角色管理",
+    "description": "管理角色和权限。",
+    "breadcrumb": {
+      "roles": "角色列表"
+    },
+    "button": {
+      "create": "新建角色"
+    },
+    "table": {
+      "name": "角色名称",
+      "code": "角色编码",
+      "description": "描述",
+      "status": "状态",
+      "createdAt": "创建时间",
+      "type": "类型",
+      "action": "操作"
+    },
+    "type": {
+      "system": "系统",
+      "custom": "自定义"
+    },
+    "label": {
+      "systemRole": "系统角色"
+    },
+    "form": {
+      "title": {
+        "create": "创建角色",
+        "edit": "编辑角色"
+      },
+      "name": {
+        "label": "角色名称",
+        "placeholder": "请输入角色名称",
+        "error": {
+          "min": "角色名称至少需要2个字符"
+        }
+      },
+      "code": {
+        "label": "角色编码",
+        "placeholder": "请输入角色编码",
+        "error": {
+          "min": "角色编码至少需要2个字符"
+        }
+      },
+      "description": {
+        "label": "描述",
+        "placeholder": "请输入描述"
+      },
+      "permissions": {
+        "label": "权限"
+      },
+      "message": {
+        "createSuccess": "角色创建成功",
+        "updateSuccess": "角色更新成功",
+        "createFailed": "创建角色失败",
+        "updateFailed": "更新角色失败",
+        "fetchFailed": "获取权限列表失败",
+        "saveFailed": "保存角色失败"
+      }
+    },
+    "permission": {
+      "module": "模块",
+      "permissions": "权限",
+      "group": {
+        "user": "用户管理",
+        "tenant": "租户管理",
+        "system": "系统设置"
+      },
+      "moduleName": {
+        "dashboard": "仪表盘",
+        "user": "用户管理",
+        "role": "角色管理",
+        "settings": "设置"
+      }
+    },
+    "message": {
+      "deleteConfirm": "确定要删除角色 \"{{name}}\" 吗？",
+      "deleteSuccess": "角色删除成功",
+      "deleteFailed": "删除角色失败",
+      "fetchFailed": "获取角色列表失败"
+    }
+  },
+  "common": {
+    "toc": "目录",
+    "status": {
+        "active": "启用",
+        "inactive": "禁用",
+        "banned": "封禁",
+        "suspended": "已暂停"
+      },
+    "role": {
+      "admin": "管理员",
+      "manager": "经理",
+      "user": "用户",
+      "system": "系统",
+      "custom": "自定义",
+      "systemRole": "系统角色"
+    },
+    "action": {
+      "cancel": "取消",
+      "confirm": "确认",
+      "submit": "提交",
+      "create": "创建",
+      "update": "更新",
+      "edit": "编辑",
+      "delete": "删除",
+      "save": "保存",
+      "back": "返回",
+      "next": "下一步",
+      "finish": "完成",
+      "openMenu": "打开菜单",
+      "viewDetails": "查看详情"
+    },
+    "searchPlaceholder": "输入关键词或搜索...",
+    "placeholder": {
+        "search": "输入关键词搜索..."
+    },
+    "table": {
+        "loading": "加载中...",
+        "noData": "暂无数据",
+        "total": "共 {{count}} 条",
+        "previous": "上一页",
+        "pageOf": "第 {{current}} 页，共 {{total}} 页",
+        "next": "下一页",
+        "actions": "操作",
+        "columnSettings": "列设置",
+        "density": "表格密度",
+        "densityDefault": "默认",
+        "densityMiddle": "中等",
+        "densityCompact": "紧凑",
+        "reload": "刷新",
+        "selected": "已选择 {{count}} 项"
+    },
+    "placeholder": {
+        "search": "输入关键词搜索..."
+    },
+    "message": {
+        "operationFailed": "操作失败",
+        "saveSuccess": "保存成功"
+    }
+  },
+  "error": {
+    "403": {
+      "title": "403 禁止访问",
+      "description": "抱歉，您没有权限访问此页面。",
+      "back": "返回仪表盘"
+    },
+    "404": {
+      "title": "404 页面未找到",
+      "description": "抱歉，您访问的页面不存在。",
+      "back": "返回仪表盘"
+    },
+    "500": {
+      "title": "500 服务器错误",
+      "description": "抱歉，服务器出错了。请稍后再试。",
+      "reload": "刷新页面",
+      "back": "返回仪表盘"
+    }
+  },
+  "profile": {
+    "title": "个人资料",
+    "header": {
+      "changeAvatar": "更换头像",
+      "editProfile": "编辑资料",
+      "department": "产品研发部",
+      "location": "上海市 · 徐汇区"
+    },
+    "basicInfo": {
+      "title": "基本信息",
+      "name": "真实姓名",
+      "nickname": "昵称",
+      "phone": "联系电话",
+      "email": "电子邮箱",
+      "joinDate": "入职日期",
+      "save": "保存更改"
+    },
+    "bio": {
+      "title": "个人简介",
+      "placeholder": "热爱技术，专注于用户体验设计和前端开发。拥有多年的全栈开发经验，善于解决复杂的技术问题。"
+    },
+    "security": {
+      "title": "账号安全",
+      "password": "账户密码",
+      "passwordSet": "已设置",
+      "change": "修改",
+      "phone": "绑定手机",
+      "changePhone": "更换",
+      "mfa": "MFA 认证",
+      "disabled": "未开启",
+      "enable": "开启"
+    },
+    "team": {
+      "title": "团队成员",
+      "role": "开发者"
+    }
+  },
+  "security": {
+    "description": "管理平台级安全策略和设置",
+    "passwordPolicy": {
+      "title": "密码策略",
+      "description": "配置密码复杂度和过期要求",
+      "minLength": "最小长度",
+      "expirationDays": "密码过期（天）",
+      "uppercase": "大写字母",
+      "lowercase": "小写字母",
+      "numbers": "数字",
+      "symbols": "符号"
+    },
+    "loginPolicy": {
+      "title": "登录策略",
+      "description": "配置账户锁定和登录尝试限制",
+      "maxFailedAttempts": "最大失败尝试次数",
+      "lockoutDuration": "锁定持续时间（分钟）"
+    },
+    "sessionPolicy": {
+      "title": "会话策略",
+      "description": "配置用户会话超时",
+      "timeout": "会话超时（分钟）"
+    },
+    "mfa": {
+      "title": "多因素认证 (MFA)",
+      "description": "配置平台访问的 MFA 要求",
+      "enforce": "强制开启 MFA",
+      "enforceDescription": "要求所有用户设置 MFA"
+    }
+  },
+  "modelConfig": {
+    "title": "大模型配置",
+    "description": "配置平台使用的大模型相关设置",
+    "generalSettings": {
+      "title": "通用设置",
+      "description": "配置大模型的基础参数"
+    },
+    "apiSettings": {
+      "title": "API 设置",
+      "description": "配置大模型 API 的访问参数",
+      "apiUrl": "API 地址",
+      "apiUrlPlaceholder": "请输入 API 地址",
+      "apiKey": "API 密钥",
+      "apiKeyPlaceholder": "请输入 API 密钥",
+      "modelName": "模型名称",
+      "modelNamePlaceholder": "请输入模型名称",
+      "temperature": "温度参数",
+      "maxTokens": "最大 Token 数"
+    },
+    "requestSettings": {
+      "title": "请求设置",
+      "description": "配置大模型请求的高级参数",
+      "timeout": "请求超时（秒）",
+      "retryCount": "重试次数",
+      "enableStreaming": "启用流式响应"
+    },
+    "safetySettings": {
+      "title": "安全设置",
+      "description": "配置内容过滤和安全策略",
+      "enableContentFilter": "启用内容过滤",
+      "filterLevel": "过滤级别",
+      "low": "低",
+      "medium": "中",
+      "high": "高"
+    },
+    "agentConfig": {
+      "title": "智能体配置",
+      "description": "配置业务智能体的相关设置",
+      "name": "智能体名称",
+      "namePlaceholder": "请输入智能体名称",
+      "description": "智能体描述",
+      "descriptionPlaceholder": "请输入智能体描述",
+      "modelConfig": "选择大模型",
+      "modelConfigPlaceholder": "请选择关联的大模型",
+      "systemPrompt": "系统提示词",
+      "systemPromptPlaceholder": "请输入系统提示词",
+      "enabled": "启用智能体",
+      "enabledDescription": "启用后，此智能体可以被正常使用",
+      "advancedParams": "高级参数 (JSON格式)",
+      "advancedParamsPlaceholder": "{\"temperature\": 0.7, \"maxTokens\": 2000}",
+      "testAgent": "测试智能体",
+      "testInput": "测试内容",
+      "testInputPlaceholder": "请输入测试内容...",
+      "testResult": "测试结果",
+      "testAgentTitle": "测试智能体: {{name}}",
+      "testAgentDescription": "输入测试内容，验证智能体是否正常工作",
+      "addAgent": "添加智能体",
+      "editAgent": "编辑智能体配置",
+      "createAgent": "添加智能体配置",
+      "editAgentTitle": "修改现有智能体的配置",
+      "createAgentDescription": "添加新的智能体配置",
+      "agentList": "智能体配置列表",
+      "enabled": "启用",
+      "disabled": "禁用"
+    }
+  },
+  "tenant": {
+    "title": "租户管理",
+    "description": "管理系统中的所有租户。",
+    "switcher": {
+      "success": "切换租户成功",
+      "error": "切换租户失败",
+      "selectTenant": "选择租户",
+      "defaultCode": "租户",
+      "availableTenants": "可用租户",
+      "create": "创建租户",
+      "createToast": "创建租户"
+    },
+    "table": {
+      "name": "租户名称",
+      "code": "租户编码",
+      "domain": "域名",
+      "status": "状态",
+      "createdAt": "创建时间",
+      "subscription": "订阅",
+      "action": "操作"
+    },
+    "action": {
+        "viewDetails": "查看详情"
+    },
+    "form": {
+      "title": {
+        "create": "创建租户",
+        "edit": "编辑租户"
+      },
+      "name": { "label": "名称", "placeholder": "请输入租户名称" },
+      "code": { "label": "编码", "placeholder": "请输入租户编码" },
+      "domain": { "label": "域名", "placeholder": "请输入域名" },
+      "logo": { "label": "Logo" }
+    },
+    "message": {
+        "createSuccess": "租户创建成功",
+        "updateSuccess": "租户更新成功",
+        "deleteConfirm": "确定要删除租户 \"{{name}}\" 吗？",
+        "deleteSuccess": "租户删除成功",
+        "selectTenant": "请选择一个租户以查看内容。"
+    }
+  },
+  "organization": {
+    "title": "组织管理",
+    "description": "管理部门和成员结构。",
+    "scope": {
+      "label": "组织范围",
+      "platform": "SaaS 平台",
+      "selectTenant": "选择租户"
+    },
+    "department": {
+      "title": "部门列表",
+      "add": "添加部门",
+      "edit": "编辑部门",
+      "delete": "删除部门",
+      "name": { "label": "部门名称", "placeholder": "请输入部门名称" },
+      "code": { "label": "部门编码", "placeholder": "请输入部门编码" },
+      "manager": { "label": "负责人", "placeholder": "选择负责人" },
+      "description": { "label": "描述", "placeholder": "请输入描述" },
+      "searchPlaceholder": "搜索部门...",
+      "empty": "暂无部门",
+      "searchEmpty": "未找到匹配的部门",
+      "listFor": "{{name}} 组织列表",
+      "table": {
+        "createdAt": "创建时间",
+        "status": "状态"
+      },
+      "stats": {
+        "total": "部门总数",
+        "root": "一级部门",
+        "children": "直属子部门"
+      },
+      "detail": {
+        "id": "部门 ID",
+        "parentId": "上级部门",
+        "order": "排序",
+        "root": "根部门"
+      },
+      "form": {
+        "title": {
+          "create": "创建部门",
+          "edit": "编辑部门"
+        },
+        "description": {
+          "create": "为组织新增一个部门。",
+          "edit": "更新部门详细信息。"
+        },
+        "parent": {
+          "label": "上级部门",
+          "placeholder": "选择上级部门",
+          "root": "根部门（无）"
+        },
+        "order": {
+          "label": "排序"
+        },
+        "name": {
+          "error": {
+            "min": "部门名称至少需要2个字符"
+          }
+        },
+        "code": {
+          "error": {
+            "min": "部门编码至少需要2个字符"
+          }
+        }
+      },
+      "select": "选择部门",
+      "createPrompt": "在左侧选择一个部门查看详情，或创建一个新部门",
+      "message": {
+          "createSuccess": "部门创建成功",
+          "updateSuccess": "部门更新成功",
+          "deleteConfirm": "确定要删除部门 \"{{name}}\" 吗？",
+          "deleteSuccess": "部门删除成功",
+          "fetchFailed": "获取部门列表失败",
+          "deleteFailed": "删除部门失败"
+      }
+    },
+    "member": {
+        "title": "部门成员",
+        "manage": "管理成员",
+        "message": {
+          "listFor": "查看 {{name}} 的成员列表"
+        }
+    }
+  },
+  "application": {
+    "title": "应用管理",
+    "description": "管理系统中的应用。",
+    "tenant": {
+      "title": "应用订阅",
+      "description": "订阅和管理租户应用。",
+      "browseMarketplace": "浏览应用市场",
+      "status": {
+        "active": "已订阅",
+        "inactive": "未订阅",
+        "suspended": "已暂停"
+      },
+      "started": "订阅于 {{date}}",
+      "action": {
+        "unsubscribe": "取消订阅"
+      },
+      "empty": "暂无订阅应用，去市场看看吧",
+      "message": {
+        "subscribeSuccess": "订阅成功",
+        "subscribeFailed": "订阅失败",
+        "unsubscribeSuccess": "取消订阅成功",
+        "unsubscribeFailed": "取消订阅失败",
+        "unsubscribeConfirm": "确定要取消订阅该应用吗？",
+        "fetchFailed": "获取订阅列表失败"
+      }
+    },
+    "marketplace": {
+      "title": "应用市场",
+      "description": "浏览并订阅可用的应用。"
+    },
+    "table": {
+        "name": "应用名称",
+        "code": "应用编码",
+        "category": "分类",
+        "price": "价格",
+        "status": "状态",
+        "action": "操作"
+    },
+    "button": {
+        "register": "注册应用",
+        "subscribe": "订阅",
+        "subscribed": "已订阅"
+    },
+    "message": {
+        "deleteConfirm": "确定要删除应用 \"{{name}}\" 吗？",
+        "deleteSuccess": "应用删除成功",
+        "deleteFailed": "删除应用失败"
+    },
+    "platform": {
+      "title": "应用注册",
+      "description": "管理平台上可用的应用程序。",
+      "table": {
+        "name": "应用名称",
+        "code": "应用编码",
+        "version": "版本",
+        "status": "状态",
+        "provider": "提供商",
+        "action": "操作"
+      },
+      "form": {
+        "title": {
+            "create": "注册应用",
+            "edit": "编辑应用"
+        },
+        "name": { "label": "应用名称", "placeholder": "请输入应用名称" },
+        "code": { "label": "应用编码", "placeholder": "请输入应用编码" }
+      }
+    }
+  }
+}

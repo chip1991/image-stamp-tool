@@ -1,0 +1,1 @@
+import{h as r}from"./index-G4-pyg2P.js";const s=()=>({success:s=>r.success(s),error:s=>r.error(s),info:s=>r.info(s),warning:s=>r.warning(s)});export{s as u};

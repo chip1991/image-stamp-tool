@@ -1,0 +1,1058 @@
+{
+  "settings": {
+    "title": "Account Settings",
+    "subtitle": "Manage your account preferences and system settings",
+    "language": {
+      "title": "Language & Region",
+      "description": "Select your preferred interface language",
+      "zh": "Simplified Chinese",
+      "en": "English",
+      "zh-TW": "Traditional Chinese"
+    },
+    "notification": {
+      "title": "Notification Settings",
+      "email": {
+        "title": "Email Notifications",
+        "desc": "Receive emails about important updates or activities"
+      },
+      "system": {
+        "title": "System Messages",
+        "desc": "Receive in-app push notifications"
+      },
+      "marketing": {
+        "title": "Marketing",
+        "desc": "Receive product recommendations and offers"
+      }
+    },
+    "appearance": {
+      "title": "Appearance Settings",
+      "theme": {
+        "system": {
+          "title": "Follow System",
+          "desc": "Automatically adapt to system theme"
+        },
+        "light": {
+          "title": "Light Mode",
+          "desc": "Always use light appearance"
+        },
+        "dark": {
+          "title": "Dark Mode",
+          "desc": "Always use dark appearance"
+        }
+      },
+      "color": {
+        "title": "Theme Color"
+      },
+      "watermark": {
+        "title": "Global Watermark",
+        "desc": "Show security watermark on all pages to prevent sensitive info leakage"
+      }
+    },
+    "security": {
+      "title": "Login & Security",
+      "password": "Password",
+      "passwordSet": "Set",
+      "change": "Change",
+      "phone": "Phone",
+      "changePhone": "Change",
+      "mfa": {
+        "title": "Multi-Factor Authentication (MFA)",
+        "description": "Configure MFA requirements for platform access",
+        "enforce": "Enforce MFA",
+        "enforceDescription": "Require all users to set up MFA"
+      },
+      "disabled": "Disabled",
+      "enable": "Enable",
+      "device": {
+        "current": "Current Device",
+        "online": "Online",
+        "logout": "Logout",
+        "logoutAll": "Logout All Devices"
+      }
+    }
+  },
+  "menu": {
+    "modelConfig": "Model Configuration",
+    "agentConfig": "Agent Configuration",
+    "dashboard": "Dashboard",
+    "tenants": "Tenants",
+    "users": "Users",
+    "roles": "Roles",
+    "platformRoles": "Platform Roles",
+    "tenantRoles": "Tenant Roles",
+    "organization": "Organization",
+    "applications": "Applications",
+    "myApps": "My Apps",
+    "examples": "Examples",
+    "examples.overview": "Overview",
+    "examples.splitPane": "Split Pane",
+    "examples.stepForm": "Step Form",
+    "examples.schemaForm": "Schema Form",
+    "examples.upload": "Upload",
+    "examples.editor": "Rich Text Editor",
+    "examples.descriptions": "Descriptions",
+    "examples.editableTable": "Editable Table",
+    "examples.dataTable": "Data Table",
+    "examples.proTable": "Pro Table",
+    "examples.charts": "Charts",
+    "examples.markdown": "Markdown Example",
+    "examples.dialog": "Dialog",
+    "examples.result": "Result Page",
+    "mobileComponents": "Mobile Components",
+    "mobile": {
+      "basics": "Basics",
+      "primitives": "Primitives",
+      "navigation": "Navigation",
+      "display": "Display",
+      "feedback": "Feedback",
+      "form": "Form",
+      "sprint3Sprint4": "Sprint3 & Sprint4 Components",
+      "advanced": "Advanced",
+      "charts": "Charts"
+    },
+    "settings": "Settings",
+    "profile": "Profile",
+    "signout": "Sign Out"
+  },
+  "examples": {
+        "proTable": {
+            "title": "ProTable Enhanced",
+            "description": "A powerful table component with Row Selection, Density Control, Column Visibility, and Advanced Filtering.",
+            "headerTitle": "User Management",
+            "columns": {
+                "id": "ID",
+                "name": "Name",
+                "email": "Email",
+                "role": "Role",
+                "department": "Department",
+                "phone": "Phone",
+                "location": "Location",
+                "joinDate": "Join Date",
+                "bio": "Bio",
+                "status": "Status",
+                "lastLogin": "Last Login",
+                "actions": "Actions"
+            },
+            "filter": {
+                "username": "Username",
+                "usernamePlaceholder": "Search username",
+                "email": "Email",
+                "emailPlaceholder": "Search email",
+                "role": "Role",
+                "rolePlaceholder": "Select role"
+            },
+            "toolbar": {
+                "newUser": "New User",
+                "delete": "Delete ({{count}})"
+            },
+            "status": {
+                "active": "Active",
+                "inactive": "Inactive"
+            }
+        },
+        "overview": {
+      "title": "Component Overview",
+      "description": "A collection of high-quality UI components used throughout the application.",
+      "general": { "title": "General", "desc": "Basic buttons, typography, and icons." },
+      "layout": { "title": "Layout", "desc": "Components for organizing page structure." },
+      "dataEntry": { "title": "Data Entry", "desc": "Forms and input controls." },
+      "dataDisplay": { "title": "Data Display", "desc": "Displaying structured data." },
+      "feedback": { "title": "Feedback", "desc": "Providing feedback to user actions." }
+    },
+    "splitPane": {
+      "title": "SplitPane",
+      "description": "A component for creating resizable split layouts.",
+      "basic": { "title": "Basic Usage", "desc": "Horizontal split." },
+      "nested": { "title": "Nested Usage", "desc": "Combining horizontal and vertical splits." },
+      "props": { "title": "SplitPane Props" }
+    },
+    "stepForm": {
+      "title": "StepForm",
+      "description": "Break a long form into multiple steps.",
+      "basic": { "title": "Basic Usage", "desc": "A simple step form example." },
+      "props": { "title": "StepForm Props" },
+      "step1": {
+        "title": "Verification",
+        "description": "Verify your identity",
+        "email": "Email Address",
+        "placeholder": "Enter your email"
+      },
+      "step2": {
+        "title": "Profile Info",
+        "description": "Fill in your details",
+        "fullName": "Full Name",
+        "placeholder": "Enter your name"
+      },
+      "step3": {
+        "title": "Done",
+        "success": "Verification Successful"
+      }
+    },
+    "schemaForm": {
+      "title": "Configuration Based Form",
+      "description": "Generated from JSON configuration with validation.",
+      "basic": { "title": "Basic Usage", "desc": "Standard form with various input types." },
+      "grid": { "title": "Grid Layout", "desc": "Using column prop and span for layout control." },
+      "props": { "title": "SchemaForm Props" },
+      "field": {
+        "username": "Username",
+        "email": "Email",
+        "role": "Role",
+        "age": "Age",
+        "agree": "I agree to terms",
+        "firstname": "First Name",
+        "lastname": "Last Name",
+        "address": "Address",
+        "placeholder": {
+          "username": "Enter username",
+          "email": "Enter email"
+        },
+        "option": {
+          "admin": "Admin",
+          "user": "User",
+          "none": "None"
+        }
+      }
+    },
+    "descriptions": {
+      "title": "Descriptions",
+      "description": "Display multiple read-only fields in groups.",
+      "basic": { "title": "Basic Usage", "desc": "Default descriptions with border and title." },
+      "props": { "title": "Descriptions Props" },
+      "itemProps": { "title": "DescriptionItem Props" },
+      "userInfo": "User Info",
+      "field": {
+        "username": "Username",
+        "telephone": "Telephone",
+        "live": "Live",
+        "remark": "Remark",
+        "address": "Address"
+      },
+      "data": {
+        "name": "Zhou Maomao",
+        "city": "Hangzhou, Zhejiang",
+        "empty": "Empty",
+        "fullAddress": "No. 18, Wantang Road, Xihu District, Hangzhou, Zhejiang, China"
+      }
+    },
+    "editableTable": {
+      "title": "Editable Table",
+      "description": "A table component that supports inline editing.",
+      "basic": { "title": "Basic Usage", "desc": "Click the edit icon to modify row data." },
+      "props": { "title": "EditableTable Props" },
+      "col": {
+        "id": "ID",
+        "name": "Name",
+        "email": "Email",
+        "role": "Role"
+      },
+      "alert": {
+        "saved": "Saved data has been printed to the console"
+      }
+    },
+    "dataTable": {
+      "title": "Data Table",
+      "description": "A powerful data table with sorting, filtering, and pagination.",
+      "tableTitle": "User List",
+      "col": {
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "lastLogin": "Last Login"
+      }
+    },
+    "charts": {
+      "title": "Charts",
+      "description": "Common chart components based on Recharts.",
+      "bar": {
+        "title": "Bar Chart",
+        "desc": "Display categorical data.",
+        "chartTitle": "Monthly Sales"
+      },
+      "pie": {
+        "title": "Pie Chart",
+        "desc": "Display proportions.",
+        "chartTitle": "Distribution"
+      },
+      "trend": {
+        "title": "Trend Chart",
+        "desc": "Display data changes over time.",
+        "chartTitle": "User Growth"
+      }
+    },
+    "upload": {
+      "title": "Upload",
+      "description": "File upload component with drag and drop support.",
+      "basic": {
+        "title": "Basic Usage",
+        "desc": "Support drag and drop and file list display."
+      }
+    },
+    "editor": {
+      "title": "Rich Text Editor",
+      "description": "WYSIWYG editor based on Tiptap.",
+      "basic": {
+        "title": "Basic Usage",
+        "desc": "Support common text formatting features."
+      }
+    },
+    "dialog": {
+      "title": "Dialog",
+      "description": "Modal dialog for important information interaction.",
+      "basic": {
+        "title": "Basic Usage",
+        "desc": "Dialog containing a form."
+      },
+      "btn": {
+        "editProfile": "Edit Profile",
+        "save": "Save Changes"
+      },
+      "modal": {
+        "title": "Edit Profile",
+        "desc": "Make changes to your profile here. Click save when you're done."
+      },
+      "form": {
+        "name": "Name",
+        "username": "Username"
+      }
+    },
+    "result": {
+      "title": "Result",
+      "description": "Used to feed back the results of a series of operational tasks.",
+      "success": {
+        "title": "Success",
+        "desc": "Show a success message.",
+        "resultTitle": "Successfully Purchased Cloud Server ECS!",
+        "resultSubTitle": "Order number: 2017182818828182881 Cloud server configuration takes 1-5 minutes, please wait.",
+        "btn": {
+          "console": "Go Console",
+          "buyAgain": "Buy Again"
+        }
+      },
+      "error": {
+        "title": "Error",
+        "desc": "Show an error message.",
+        "resultTitle": "Submission Failed",
+        "resultSubTitle": "Please check and modify the following information before resubmitting."
+      },
+      "props": { "title": "Result Props" }
+    },
+    "apiTable": {
+      "header": {
+        "prop": "Prop",
+        "type": "Type",
+        "default": "Default",
+        "desc": "Description"
+      }
+    },
+    "componentPreview": {
+      "btn": {
+        "showCode": "Show Code",
+        "hideCode": "Hide Code"
+      }
+    }
+  },
+  "command": {
+    "dialogLabel": "Command Menu",
+    "empty": "No results found.",
+    "suggestions": "Suggestions",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "settings": "Settings",
+    "dashboard": "Dashboard",
+    "system": "System",
+    "account": "Account",
+    "profile": "Profile",
+    "logout": "Log out",
+    "footer": {
+      "navigate": "Use arrow keys to navigate",
+      "select": "to select"
+    }
+  },
+  "tour": {
+    "sidebar": {
+      "title": "Navigation Menu",
+      "description": "Navigate through different modules of the application here."
+    },
+    "command": {
+      "title": "Command Menu",
+      "description": "Press Cmd+K or click here to access global commands and navigation."
+    },
+    "theme": {
+      "title": "Theme Settings",
+      "description": "Customize appearance, including colors, radius, and scaling."
+    },
+    "profile": {
+      "title": "User Profile",
+      "description": "Manage your account settings and preferences."
+    }
+  },
+  "pagination": {
+    "prev": "Previous",
+    "next": "Next",
+    "total": "Page {{current}} of {{total}}"
+  },
+  "header": {
+    "fullscreen": {
+      "enter": "Fullscreen",
+      "exit": "Exit Fullscreen"
+    },
+    "search": {
+      "placeholder": "Search..."
+    },
+    "notice": {
+      "tab": {
+        "notification": "Notifications",
+        "message": "Messages",
+        "event": "Todos"
+      },
+      "empty": {
+        "notification": "You have viewed all notifications",
+        "message": "You have read all messages",
+        "event": "You have completed all todos"
+      },
+      "clear": "Clear",
+      "viewMore": "View More"
+    }
+  },
+  "theme": {
+    "title": "Theme Settings",
+    "mode": {
+      "title": "Theme Mode",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "color": {
+      "title": "Theme Color"
+    }
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Please login to your account to continue",
+    "form": {
+      "username": {
+        "label": "Username",
+        "placeholder": "Enter username",
+        "required": "Please enter username and password"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Enter password"
+      },
+      "remember": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "submit": "Login",
+      "noAccount": "Don't have an account?",
+      "register": "Register now"
+    },
+    "message": {
+      "success": "Login successful",
+      "failed": "Login failed: {{error}}"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Welcome back to your dashboard overview.",
+    "section": {
+      "overview": "Overview",
+      "recentSales": "Recent Sales"
+    },
+    "stats": {
+      "revenue": {
+        "title": "Total Revenue",
+        "period": "from last month"
+      },
+      "subscriptions": {
+        "title": "Subscriptions",
+        "period": "from last month"
+      },
+      "sales": {
+        "title": "Sales",
+        "period": "from last month"
+      },
+      "activeNow": {
+        "title": "Active Now",
+        "period": "since last hour"
+      }
+    },
+    "placeholder": "Chart Placeholder",
+    "error": "Failed to load dashboard data"
+  },
+  "user": {
+    "title": "User Management",
+    "description": "Manage tenant users and their roles.",
+    "platform": {
+      "description": "Platform-level user management, including platform operators and all tenant users."
+    },
+    "breadcrumb": {
+      "system": "System",
+      "users": "Users"
+    },
+    "button": {
+      "add": "Add User"
+    },
+    "filter": {
+      "scope": "User Scope Filter:",
+      "platformUsers": "Platform Users",
+      "allTenantUsers": "All Tenant Users",
+      "username": "Username",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status"
+    },
+    "table": {
+      "name": "Name",
+      "user": "User",
+      "role": "Role",
+      "department": "Department",
+      "typeTenant": "Type / Tenant",
+      "createdAt": "Created At",
+      "status": "Status",
+      "action": {
+        "title": "Action",
+        "edit": "Edit User",
+        "delete": "Delete",
+        "openMenu": "Open menu"
+      }
+    },
+    "form": {
+      "title": {
+        "create": "Create User",
+        "edit": "Edit User"
+      },
+      "avatar": {
+        "label": "Avatar"
+      },
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter name",
+        "error": {
+          "min": "Name must be at least 2 characters"
+        }
+      },
+      "department": {
+        "label": "Department",
+        "placeholder": "Select department",
+        "none": "None"
+      },
+      "description": {
+        "create": "Add a new user to the tenant.",
+        "edit": "Update user details."
+      },
+      "username": {
+        "label": "Username",
+        "placeholder": "Enter username",
+        "error": {
+          "min": "Username must be at least 3 characters"
+        }
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "Enter email",
+        "error": {
+          "invalid": "Invalid email address"
+        }
+      },
+      "role": {
+        "label": "Role",
+        "placeholder": "Select role",
+        "error": {
+          "required": "Role is required"
+        }
+      },
+      "status": {
+        "label": "Status",
+        "placeholder": "Select status"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Enter password",
+        "error": {
+          "min": "Password must be at least 6 characters"
+        }
+      },
+      "message": {
+        "createSuccess": "User created successfully",
+        "updateSuccess": "User updated successfully",
+        "operationFailed": "Operation failed"
+      }
+    },
+    "message": {
+      "deleteConfirm": "Are you sure you want to delete user \"{{name}}\"?",
+      "deleteSuccess": "User deleted successfully",
+      "deleteFailed": "Failed to delete user",
+      "fetchFailed": "Failed to fetch users",
+      "createSuccess": "User created successfully",
+      "updateSuccess": "User updated successfully"
+    },
+    "type": {
+      "platform": "Platform User"
+    },
+    "list": {
+      "platform": "Platform User List",
+      "allTenants": "All Tenant User List"
+    }
+  },
+  "role": {
+    "title": "Role Management",
+    "description": "Manage roles and permissions.",
+    "breadcrumb": {
+      "roles": "Roles"
+    },
+    "button": {
+      "create": "Create Role"
+    },
+    "table": {
+      "name": "Role Name",
+      "code": "Role Code",
+      "description": "Description",
+      "status": "Status",
+      "createdAt": "Created At",
+      "type": "Type",
+      "action": "Actions"
+    },
+    "type": {
+      "system": "System",
+      "custom": "Custom"
+    },
+    "label": {
+      "systemRole": "System Role"
+    },
+    "form": {
+      "title": {
+        "create": "Create Role",
+        "edit": "Edit Role"
+      },
+      "name": {
+        "label": "Role Name",
+        "placeholder": "Enter role name",
+        "error": {
+          "min": "Role name must be at least 2 characters"
+        }
+      },
+      "code": {
+        "label": "Role Code",
+        "placeholder": "Enter role code",
+        "error": {
+          "min": "Role code must be at least 2 characters"
+        }
+      },
+      "description": {
+        "label": "Description",
+        "placeholder": "Enter description"
+      },
+      "permissions": {
+        "label": "Permissions"
+      },
+      "message": {
+        "createSuccess": "Role created successfully",
+        "updateSuccess": "Role updated successfully",
+        "createFailed": "Failed to create role",
+        "updateFailed": "Failed to update role",
+        "fetchFailed": "Failed to fetch permissions",
+        "saveFailed": "Failed to save role"
+      }
+    },
+    "permission": {
+      "module": "Module",
+      "permissions": "Permissions",
+      "group": {
+        "user": "User Management",
+        "tenant": "Tenant Management",
+        "system": "System Settings"
+      },
+      "moduleName": {
+        "dashboard": "Dashboard",
+        "user": "User Management",
+        "role": "Role Management",
+        "settings": "Settings"
+      }
+    },
+    "message": {
+      "deleteConfirm": "Are you sure you want to delete role \"{{name}}\"?",
+      "deleteSuccess": "Role deleted successfully",
+      "deleteFailed": "Failed to delete role",
+      "fetchFailed": "Failed to fetch roles"
+    }
+  },
+  "common": {
+    "toc": "On this page",
+    "status": {
+        "active": "Active",
+        "inactive": "Inactive",
+        "banned": "Banned",
+        "suspended": "Suspended"
+      },
+    "role": {
+      "admin": "Admin",
+      "manager": "Manager",
+      "user": "User",
+      "system": "System",
+      "custom": "Custom",
+      "systemRole": "System Role"
+    },
+    "action": {
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "submit": "Submit",
+      "create": "Create",
+      "update": "Update",
+      "edit": "Edit",
+      "delete": "Delete",
+      "save": "Save",
+      "back": "Back",
+      "next": "Next",
+      "finish": "Finish",
+      "openMenu": "Open menu",
+      "viewDetails": "View Details"
+    },
+    "searchPlaceholder": "Search commands or type to search...",
+    "placeholder": {
+        "search": "Search..."
+    },
+    "loading": "Loading...",
+    "table": {
+        "loading": "Loading...",
+        "noData": "No Data",
+        "total": "Total {{count}} items",
+        "previous": "Previous",
+        "pageOf": "Page {{current}} of {{total}}",
+        "next": "Next",
+        "actions": "Actions",
+        "columnSettings": "Column Settings",
+        "density": "Density",
+        "densityDefault": "Default",
+        "densityMiddle": "Middle",
+        "densityCompact": "Compact",
+        "reload": "Reload",
+        "selected": "{{count}} selected"
+    },
+    "message": {
+      "operationFailed": "Operation failed",
+      "saveSuccess": "Saved successfully"
+    }
+  },
+  "error": {
+    "403": {
+      "title": "403 Forbidden",
+      "description": "Sorry, you don't have permission to access this page.",
+      "back": "Back to Dashboard"
+    },
+    "404": {
+      "title": "404 Not Found",
+      "description": "Sorry, the page you are looking for does not exist.",
+      "back": "Back to Dashboard"
+    },
+    "500": {
+      "title": "500 Server Error",
+      "description": "Sorry, something went wrong on our end. Please try again later.",
+      "reload": "Reload Page",
+      "back": "Back to Dashboard"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "header": {
+      "changeAvatar": "Change Avatar",
+      "editProfile": "Edit Profile",
+      "department": "Product R&D",
+      "location": "Shanghai · Xuhui"
+    },
+    "basicInfo": {
+      "title": "Basic Information",
+      "name": "Full Name",
+      "nickname": "Nickname",
+      "phone": "Phone Number",
+      "email": "Email",
+      "joinDate": "Join Date",
+      "save": "Save Changes"
+    },
+    "bio": {
+      "title": "Bio",
+      "placeholder": "Passionate about technology, focusing on UX design and frontend development. Years of full-stack experience, good at solving complex technical problems."
+    },
+    "security": {
+      "title": "Account Security",
+      "password": "Password",
+      "passwordSet": "Set",
+      "change": "Change",
+      "phone": "Phone",
+      "changePhone": "Change",
+      "mfa": "MFA",
+      "disabled": "Disabled",
+      "enable": "Enable"
+    },
+    "team": {
+      "title": "Team Members",
+      "role": "Developer"
+    }
+  },
+  "modelConfig": {
+    "title": "Model Configuration",
+    "description": "Configure large language model settings for the platform",
+    "generalSettings": {
+      "title": "General Settings",
+      "description": "Configure basic parameters for the large language model"
+    },
+    "apiSettings": {
+      "title": "API Settings",
+      "description": "Configure API access parameters for the large language model",
+      "apiUrl": "API URL",
+      "apiUrlPlaceholder": "Enter API URL",
+      "apiKey": "API Key",
+      "apiKeyPlaceholder": "Enter API Key",
+      "modelName": "Model Name",
+      "modelNamePlaceholder": "Enter model name",
+      "temperature": "Temperature",
+      "maxTokens": "Max Tokens"
+    },
+    "requestSettings": {
+      "title": "Request Settings",
+      "description": "Configure advanced parameters for model requests",
+      "timeout": "Request Timeout (seconds)",
+      "retryCount": "Retry Count",
+      "enableStreaming": "Enable Streaming Response"
+    },
+    "safetySettings": {
+      "title": "Safety Settings",
+      "description": "Configure content filtering and security policies",
+      "enableContentFilter": "Enable Content Filtering",
+      "filterLevel": "Filter Level",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "agentConfig": {
+      "title": "Agent Configuration",
+      "description": "Configure business agent settings",
+      "name": "Agent Name",
+      "namePlaceholder": "Enter agent name",
+      "description": "Agent Description",
+      "descriptionPlaceholder": "Enter agent description",
+      "modelConfig": "Select Model",
+      "modelConfigPlaceholder": "Select associated model",
+      "systemPrompt": "System Prompt",
+      "systemPromptPlaceholder": "Enter system prompt",
+      "enabled": "Enable Agent",
+      "enabledDescription": "When enabled, this agent can be used normally",
+      "advancedParams": "Advanced Parameters (JSON)",
+      "advancedParamsPlaceholder": "{\"temperature\": 0.7, \"maxTokens\": 2000}",
+      "testAgent": "Test Agent",
+      "testInput": "Test Input",
+      "testInputPlaceholder": "Enter test content...",
+      "testResult": "Test Result",
+      "testAgentTitle": "Test Agent: {{name}}",
+      "testAgentDescription": "Enter test content to verify if the agent works properly",
+      "addAgent": "Add Agent",
+      "editAgent": "Edit Agent Configuration",
+      "createAgent": "Add Agent Configuration",
+      "editAgentTitle": "Modify existing agent configuration",
+      "createAgentDescription": "Add new agent configuration",
+      "agentList": "Agent Configuration List",
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    }
+  },
+  "tenant": {
+    "title": "Tenant Management",
+    "description": "Manage all tenants in the system.",
+    "switcher": {
+      "success": "Switched tenant successfully",
+      "error": "Failed to switch tenant",
+      "selectTenant": "Select Tenant",
+      "defaultCode": "Tenant",
+      "availableTenants": "Available Tenants",
+      "create": "Create Tenant",
+      "createToast": "Create Tenant"
+    },
+    "table": {
+      "name": "Tenant Name",
+      "code": "Tenant Code",
+      "domain": "Domain",
+      "status": "Status",
+      "createdAt": "Created At",
+      "subscription": "Subscription",
+      "action": "Actions"
+    },
+    "action": {
+        "viewDetails": "View Details"
+    },
+    "form": {
+      "title": {
+        "create": "Create Tenant",
+        "edit": "Edit Tenant"
+      },
+      "name": { "label": "Name", "placeholder": "Enter tenant name" },
+      "code": { "label": "Code", "placeholder": "Enter tenant code" },
+      "domain": { "label": "Domain", "placeholder": "Enter domain" },
+      "logo": { "label": "Logo" }
+    },
+    "message": {
+        "createSuccess": "Tenant created successfully",
+        "updateSuccess": "Tenant updated successfully",
+        "deleteConfirm": "Are you sure you want to delete tenant \"{{name}}\"?",
+        "deleteSuccess": "Tenant deleted successfully",
+        "selectTenant": "Please select a tenant to view content."
+    }
+  },
+  "organization": {
+    "title": "Organization",
+    "description": "Manage departments and member structure.",
+    "scope": {
+      "label": "Organization Scope",
+      "platform": "SaaS Platform",
+      "selectTenant": "Select Tenant"
+    },
+    "department": {
+      "title": "Departments",
+      "add": "Add Department",
+      "edit": "Edit Department",
+      "delete": "Delete Department",
+      "name": { "label": "Department Name", "placeholder": "Enter department name" },
+      "code": { "label": "Department Code", "placeholder": "Enter department code" },
+      "manager": { "label": "Manager", "placeholder": "Select manager" },
+      "description": { "label": "Description", "placeholder": "Enter description" },
+      "searchPlaceholder": "Search departments...",
+      "empty": "No departments found",
+      "searchEmpty": "No matching departments",
+      "listFor": "Organization list for {{name}}",
+      "table": {
+        "createdAt": "Created At",
+        "status": "Status"
+      },
+        "stats": {
+          "total": "Total Departments",
+          "root": "Root Departments",
+          "children": "Direct Children"
+        },
+        "detail": {
+          "id": "Department ID",
+          "parentId": "Parent Department",
+          "order": "Order",
+          "root": "Root"
+        },
+        "form": {
+          "title": {
+            "create": "Create Department",
+            "edit": "Edit Department"
+          },
+          "description": {
+            "create": "Add a new department to the organization.",
+            "edit": "Update department details."
+          },
+          "parent": {
+            "label": "Parent Department",
+            "placeholder": "Select parent department",
+            "root": "Root (None)"
+          },
+          "order": {
+            "label": "Order"
+          },
+          "name": {
+            "error": {
+              "min": "Department name must be at least 2 characters"
+            }
+          },
+          "code": {
+            "error": {
+              "min": "Department code must be at least 2 characters"
+            }
+          }
+        },
+      "select": "Select Department",
+      "createPrompt": "Select a department from the left to view details, or create a new department",
+      "message": {
+          "createSuccess": "Department created successfully",
+          "updateSuccess": "Department updated successfully",
+          "deleteConfirm": "Are you sure you want to delete department \"{{name}}\"?",
+          "deleteSuccess": "Department deleted successfully",
+          "fetchFailed": "Failed to fetch departments",
+          "deleteFailed": "Failed to delete department"
+      }
+    },
+    "member": {
+      "title": "Members",
+      "add": "Add Member",
+      "remove": "Remove Member",
+      "manage": "Manage Members",
+      "message": {
+          "addSuccess": "Member added successfully",
+          "removeSuccess": "Member removed successfully",
+          "removeConfirm": "Are you sure you want to remove member \"{{name}}\"?",
+          "listFor": "Viewing members for {{name}}"
+      }
+    }
+  },
+  "application": {
+    "title": "Application Management",
+    "description": "Manage applications in the system.",
+    "tenant": {
+      "title": "App Subscriptions",
+      "description": "Subscribe and manage tenant applications.",
+      "browseMarketplace": "Browse Marketplace",
+      "status": {
+        "active": "Subscribed",
+        "inactive": "Not Subscribed",
+        "suspended": "Suspended"
+      },
+      "started": "Subscribed on {{date}}",
+      "action": {
+        "unsubscribe": "Unsubscribe"
+      },
+      "empty": "No subscriptions yet, browse marketplace",
+      "message": {
+        "subscribeSuccess": "Subscribed successfully",
+        "subscribeFailed": "Failed to subscribe",
+        "unsubscribeSuccess": "Unsubscribed successfully",
+        "unsubscribeFailed": "Failed to unsubscribe",
+        "unsubscribeConfirm": "Are you sure you want to unsubscribe from this app?",
+        "fetchFailed": "Failed to fetch subscriptions"
+      }
+    },
+    "marketplace": {
+      "title": "App Marketplace",
+      "description": "Browse and subscribe to available applications."
+    },
+    "table": {
+        "name": "App Name",
+        "code": "App Code",
+        "category": "Category",
+        "price": "Price",
+        "status": "Status",
+        "action": "Actions"
+    },
+    "button": {
+        "register": "Register App",
+        "subscribe": "Subscribe",
+        "subscribed": "Subscribed"
+    },
+    "message": {
+        "deleteConfirm": "Are you sure you want to delete app \"{{name}}\"?",
+        "deleteSuccess": "App deleted successfully",
+        "deleteFailed": "Failed to delete app"
+    },
+    "platform": {
+      "title": "App Registry",
+      "description": "Manage applications available on the platform.",
+      "table": {
+        "name": "App Name",
+        "code": "App Code",
+        "version": "Version",
+        "status": "Status",
+        "provider": "Provider",
+        "action": "Actions"
+      },
+      "form": {
+        "title": {
+            "create": "Register App",
+            "edit": "Edit App"
+        },
+        "name": { "label": "App Name", "placeholder": "Enter app name" },
+        "code": { "label": "App Code", "placeholder": "Enter app code" }
+      }
+    }
+  }
+}
